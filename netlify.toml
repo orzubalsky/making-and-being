@@ -1,3 +1,10 @@
 [build]
   base = "docs/"
 
+# Pin Ruby to a version compatible with the Bundler (2.2.22) recorded in
+# docs/Gemfile.lock. Netlify's default build image ships Ruby 3.4, whose
+# did_you_mean gem removed DidYouMean::SPELL_CHECKERS, which the vendored Thor
+# in Bundler 2.2.22 references — that mismatch crashes `bundle install`.
+[build.environment]
+  RUBY_VERSION = "3.2.2"
+
