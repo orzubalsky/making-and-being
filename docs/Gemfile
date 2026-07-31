@@ -35,3 +35,8 @@ gem "github-pages", group: :jekyll_plugins
 gem "jekyll-titles-from-headings", "~> 0.5.1"
 
 gem "webrick", "~> 1.8"
+
+# Jekyll 3.9.x is incompatible with the logger 1.6+ that ships with Ruby 3.3+
+# (NoMethodError in logger.rb's level override). Pin to the 1.5.x that Ruby 3.2
+# / GitHub Pages use so local dev works on newer Rubies too.
+gem "logger", "~> 1.5.3"
