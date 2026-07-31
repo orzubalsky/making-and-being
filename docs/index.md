@@ -3,6 +3,7 @@
 {% include vimeo.html videoId="422882497" %}
 
 [Download the full book](/pdfs/MAB_INTERIOR_FINAL.pdf){:data-use-interstitial="" download=""}{:class="button-styled-link"}
+[Apply to the Retreat](/retreat){:class="button-styled-link"}
 
 [_Making and Being_](https://www.artbook.com/9781945711077.html )  (2020, distributed by DAP) offers a framework for teaching art that emphasizes contemplation, collaboration, and political economy. Authors Susan Jahoda and Caroline Woolard, two visual arts educators and members of the collective BFAMFAPhD*, share ideas and teaching strategies that they have adapted to spaces of learning which range widely, from self-organized workshops for professional artists to Foundations BFA and MFA thesis classes. This hands-on guide includes activities, worksheets, and assignments and is a critical resource for artists and art educators today. [_Making and Being_](https://www.artbook.com/9781945711077.html ) is a book, a series of videos, a deck of cards, and an interactive website with freely downloadable content (click on links below to download worksheets, activities, and chapters as PDFs and editable Google Docs). 
 
@@ -20,24 +21,14 @@ We wrote this book for those of you who want a holistic art education that inclu
 {% include vimeo.html videoId="422884154" %}
 
 
-[Book Tour Events](/calendar)
-
 [Read an Excerpt](http://bfamfaphd.com/wp-content/uploads/2017/01/makingandbeing-digitalPDF.pdf)
 
 [Order](https://www.artbook.com/9781945711077.html){:target="_blank"}
-
-[Bulk Orders](https://www.artbook.com/9781945711077.html)
 
 [Listen](http://badatsports.com/?s=bfamfaphd)
 
 [Play](http://bfamfaphd.com/cards/)
 
 [Watch](https://vimeo.com/bfamfaphd)
-
-[Future Webinars and Workshops](https://docs.google.com/forms/d/e/1FAIpQLScnQOXXKfHIMhmjesL78RqXhSmZVMj5rdw0hfmBi3dFJQJ8pQ/viewform?usp=sf_link)
-
-[RSVP for January 25th Workshop](https://www.projectspace-efanyc.org/events/2020/1/25/bfamfaphd-making-and-being)
-
-[Contact](mailto:info@bfamfaphd.com?subject=MakingandBeing)
 
 [IG](https://www.instagram.com/makingandbeing/)

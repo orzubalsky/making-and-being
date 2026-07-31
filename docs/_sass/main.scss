@@ -44,6 +44,28 @@ dt {
   max-width: 100%;
 }
 
+img.post-content-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 2rem 0;
+}
+
+figure.image-figure {
+  margin: 2rem 0;
+
+  img.post-content-image {
+    margin: 0;
+  }
+
+  figcaption {
+    font-size: 0.83em;
+    font-style: italic;
+    margin: 0.5em 0;
+  }
+}
+
 #root {
   padding: 2rem;
 }
@@ -123,17 +145,27 @@ footer a {
 }
 
 .footer-links {
-  text-align: center;
   list-style: none;
-  font-size: 0;
+  padding: 0;
+  margin: 0 0 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
 
   & > li {
-    display: inline-block;
     font-size: 1.4rem;
+    padding: 0 1rem;
+    line-height: 1.4;
   }
 
   li:not(:first-child) {
     border-left: 1px solid $color_footer;
+  }
+
+  a {
+    display: inline;
+    margin: 0;
   }
 }
 
